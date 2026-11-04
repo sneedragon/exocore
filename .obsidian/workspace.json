@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/home/sneed/claude-grok-queue/KOSSERT-BRIEFING.md",
+                "file": "file:/home/sneed/Projekte/beetleboy-one/plan/ITEMS.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "KOSSERT-BRIEFING"
+              "title": "ITEMS"
             }
           }
         ]
@@ -141,7 +141,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:/home/sneed/claude-grok-queue/KOSSERT-BRIEFING.md",
+                "file": "file:/home/sneed/Projekte/beetleboy-one/plan/ITEMS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
