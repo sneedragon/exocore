@@ -20,8 +20,35 @@
               "icon": "lucide-file",
               "title": "ITEMS"
             }
+          },
+          {
+            "id": "a7c4c24c7113f184",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/sneed/Downloads/omp-opencode-plugin/README.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "30e006d4460b9146",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.0"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.0"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -141,7 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:/home/sneed/Projekte/beetleboy-one/plan/ITEMS.md",
+                "file": "file:/home/sneed/Downloads/omp-opencode-plugin/README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -156,8 +183,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin no longer active"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           }
         ],
@@ -175,11 +202,10 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "command-palette:Open command palette": false
     }
   },
-  "active": "0d61aa9cbdbcedf1",
+  "active": "a7c4c24c7113f184",
   "lastOpenFiles": [
     "file:/home/sneed/claude-grok-queue/AUFTRAG-2026-10-19.md",
     "file:/home/sneed/agent/work/marketing/pressemitteilung.md",
