@@ -36,6 +36,46 @@
             }
           },
           {
+            "id": "5679b10a473ff0ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/sneed/Downloads/omp-opencode-plugin/IF_YOU_ARE_CLAUD_READ_THIS_FIRST.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "IF_YOU_ARE_CLAUD_READ_THIS_FIRST"
+            }
+          },
+          {
+            "id": "6e7d3c4afa9db568",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/sneed/antigravity-migration/MIGRATION_INVENTORY.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "MIGRATION_INVENTORY"
+            }
+          },
+          {
+            "id": "e24dc26da3cad609",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
+          },
+          {
             "id": "30e006d4460b9146",
             "type": "leaf",
             "state": {
@@ -48,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -168,7 +208,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:/home/sneed/Downloads/omp-opencode-plugin/README.md",
+                "file": "file:/home/sneed/antigravity-migration/MIGRATION_INVENTORY.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,7 +245,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "a7c4c24c7113f184",
+  "active": "6e7d3c4afa9db568",
   "lastOpenFiles": [
     "file:/home/sneed/claude-grok-queue/AUFTRAG-2026-10-19.md",
     "file:/home/sneed/agent/work/marketing/pressemitteilung.md",
